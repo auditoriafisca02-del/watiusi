@@ -1,0 +1,17 @@
+<?php
+// src/config.php.example
+// Copy to src/config.php and fill values, or set environment variables in cPanel
+
+return [
+    'db' => [
+        'host' => getenv('DB_HOST') ?: 'localhost',
+        'name' => getenv('DB_NAME') ?: 'watiusi',
+        'user' => getenv('DB_USER') ?: 'watiusi_user',
+        'pass' => getenv('DB_PASS') ?: 'change_me'
+    ],
+    'wb' => [
+        'access_token' => getenv('WB_ACCESS_TOKEN') ?: '',
+        'phone_number_id' => getenv('WB_PHONE_NUMBER_ID') ?: '',
+        'verify_token' => getenv('WB_VERIFY_TOKEN') ?: 'verify_token_here'
+    ]
+];
